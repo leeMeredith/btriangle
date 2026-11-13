@@ -1,0 +1,8 @@
+{
+    "name": "btriangle",
+    "version": "1.0.0",
+    "author": "JD Clemon Lee Meredith",
+    "description": "Triangular spatial event detector with barycentric weights",
+    "max-version": "9.0",
+    "platform": "all"
+}
