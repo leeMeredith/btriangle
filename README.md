@@ -1,4 +1,7 @@
 # btriangle
+
+![The btriangle help patch open in Max](docs/btriangle_0.png)
+
 A Max UI external for spatial event detection and three-way blending inside a triangle.
 
 btriangle reports when a cursor or an incoming coordinate enters or exits a
